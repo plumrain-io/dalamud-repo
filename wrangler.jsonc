@@ -1,0 +1,8 @@
+{
+  "name": "dalamud-repo",
+  "compatibility_date": "2026-12-27",
+  "assets": {
+    "directory": "./public",
+    "base_path": "/dalamud"
+  }
+}
