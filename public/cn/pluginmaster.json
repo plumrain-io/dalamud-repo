@@ -1,3 +1,39 @@
 [
-
+  {
+    "Author": "Plumrain.io",
+    "Name": "Aetherfolio - 以太手札",
+    "Punchline": "游戏资料查询、个人物品管理、库存优化、制作与资源规划助手。",
+    "Description": "以太手札（Aetherfolio）是一款面向日常游戏的个人辅助工具。\n\n- 物品资料：查询物品属性、获取途径、关联配方及购买兑换信息。\n- 个人库存：查询角色、雇员等位置的持有记录，支持标签、筛选和保护规则。\n- 库存优化：分析物品分布，试算堆叠合并及空间优化方案。\n- 制作规划：检索配方及首次制作进度，批量创建制作清单、分析材料需求，支持导出 Artisan 清单。\n- 雇员信息：查看已获取的库存、在售记录及探险任务资料。\n- 采集与成就：查询采集地点、时段及已读取的成就进度。\n\n使用 /af 打开主界面。更多说明及问题反馈请访问项目 GitHub 仓库。",
+    "RepoUrl": "https://github.com/plumrain-io/Aetherfolio",
+    "ApplicableVersion": "any",
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "Tags": [
+      "物品",
+      "库存",
+      "整理",
+      "制作",
+      "雇员",
+      "采集",
+      "成就",
+      "inventory",
+      "item",
+      "crafting",
+      "retainer",
+      "gathering",
+      "achievement",
+      "utility"
+    ],
+    "InternalName": "Aetherfolio",
+    "AssemblyVersion": "0.1.0.0",
+    "DalamudApiLevel": 15,
+    "Changelog": "### 新增\n\n- 检索物品、购买兑换途径、采集时段、成就奖励与已读取的进度。\n- 汇总背包、装备中、兵装库、鞍囊和雇员等位置的记录，区分持有与在售；支持个人标签、筛选和保护规则。\n- 试算合堆、分仓及可释放空间，按首次制作进度筛选配方、批量规划材料并导出 Artisan 清单。\n\n### 使用限制\n\n- 部分库存和进度需在游戏中访问相应界面后才能更新。历史记录或估算值不代表当前实况。\n- 雇员刷新与取物需玩家主动发起，受游戏界面和其他插件忙碌状态限制。",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://github.com/plumrain-io/Aetherfolio/releases/download/v0.1.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/plumrain-io/Aetherfolio/releases/download/v0.1.0/latest.zip",
+    "LastUpdate": 1798553920,
+    "IconUrl": "https://raw.githubusercontent.com/plumrain-io/Aetherfolio/7d1c958efb602976f104b210e9399cadf2024c41/src/Aetherfolio/Resources/icon.png"
+  }
 ]
