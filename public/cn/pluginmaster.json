@@ -26,14 +26,14 @@
       "utility"
     ],
     "InternalName": "Aetherfolio",
-    "AssemblyVersion": "0.1.0.0",
+    "AssemblyVersion": "0.1.1.0",
     "DalamudApiLevel": 15,
-    "Changelog": "### 新增\n\n- 检索物品、购买兑换途径、采集时段、成就奖励与已读取的进度。\n- 汇总背包、装备中、兵装库、鞍囊和雇员等位置的记录，区分持有与在售；支持个人标签、筛选和保护规则。\n- 试算合堆、分仓及可释放空间，按首次制作进度筛选配方、批量规划材料并导出 Artisan 清单。\n\n### 使用限制\n\n- 部分库存和进度需在游戏中访问相应界面后才能更新。历史记录或估算值不代表当前实况。\n- 雇员刷新与取物需玩家主动发起，受游戏界面和其他插件忙碌状态限制。",
+    "Changelog": "### 新增\n\n- 成就检索增加“隐藏绝版及遗产成就”选项，默认勾选。遗产大类及已确认无法新增的成就会按当前客户端 ID 规则过滤；已完成或状态未知的条目仍保留，取消勾选可恢复完整检索范围。\n- 成就检索支持将 CSV 或 JSON 直接保存到下载文件夹，导出完成后显示文件路径。复制结果改在成就页状态行提示。\n\n### 修复\n\n- 批量读取成就进度时，单项计数无效或超时不再中断整批。有效计数按角色保存在本地，可直接查看失败的成就及原因、仅重试失败项。\n- 上一次成就查询尚未结束时，自动等待最多 2 秒；仍忙时可稍后继续未执行项，无需从头查询。",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/plumrain-io/Aetherfolio/releases/download/v0.1.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/plumrain-io/Aetherfolio/releases/download/v0.1.0/latest.zip",
-    "LastUpdate": 1798553920,
-    "IconUrl": "https://raw.githubusercontent.com/plumrain-io/Aetherfolio/7d1c958efb602976f104b210e9399cadf2024c41/src/Aetherfolio/Resources/icon.png"
+    "DownloadLinkInstall": "https://github.com/plumrain-io/Aetherfolio/releases/download/v0.1.1/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/plumrain-io/Aetherfolio/releases/download/v0.1.1/latest.zip",
+    "LastUpdate": 1798571534,
+    "IconUrl": "https://raw.githubusercontent.com/plumrain-io/Aetherfolio/a5cb4255bf7081bb76cb1c55576a89d7929da874/src/Aetherfolio/Resources/icon.png"
   }
 ]
