@@ -26,14 +26,14 @@
       "utility"
     ],
     "InternalName": "Aetherfolio",
-    "AssemblyVersion": "0.1.1.0",
+    "AssemblyVersion": "0.1.2.0",
     "DalamudApiLevel": 15,
-    "Changelog": "### 新增\n\n- 成就检索增加“隐藏绝版及遗产成就”选项，默认勾选。遗产大类及已确认无法新增的成就会按当前客户端 ID 规则过滤；已完成或状态未知的条目仍保留，取消勾选可恢复完整检索范围。\n- 成就检索支持将 CSV 或 JSON 直接保存到下载文件夹，导出完成后显示文件路径。复制结果改在成就页状态行提示。\n\n### 修复\n\n- 批量读取成就进度时，单项计数无效或超时不再中断整批。有效计数按角色保存在本地，可直接查看失败的成就及原因、仅重试失败项。\n- 上一次成就查询尚未结束时，自动等待最多 2 秒；仍忙时可稍后继续未执行项，无需从头查询。",
+    "Changelog": "### 新增\n\n- 配方检索的“笔记分类”支持展开特殊配方，按房屋、友好部族任务、宇宙探索等分类过滤，也可继续选择具体分区。\n\n### 修复\n\n- 多个操作工具栏在空间不足时会自动换行，避免按钮越界或被裁切。",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/plumrain-io/Aetherfolio/releases/download/v0.1.1/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/plumrain-io/Aetherfolio/releases/download/v0.1.1/latest.zip",
-    "LastUpdate": 1798571534,
-    "IconUrl": "https://raw.githubusercontent.com/plumrain-io/Aetherfolio/a5cb4255bf7081bb76cb1c55576a89d7929da874/src/Aetherfolio/Resources/icon.png"
+    "DownloadLinkInstall": "https://github.com/plumrain-io/Aetherfolio/releases/download/v0.1.2/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/plumrain-io/Aetherfolio/releases/download/v0.1.2/latest.zip",
+    "LastUpdate": 1798639770,
+    "IconUrl": "https://raw.githubusercontent.com/plumrain-io/Aetherfolio/2622b9c5bb4b7a9860fa85eef397520e8e590b5d/src/Aetherfolio/Resources/icon.png"
   }
 ]
